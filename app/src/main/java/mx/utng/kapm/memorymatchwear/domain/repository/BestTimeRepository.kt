@@ -1,5 +1,4 @@
-package mx.utng.kapm.memorymatchwear.data.repository
-
+package mx.utng.kapm.memorymatchwear.domain.repository
 
 import kotlinx.coroutines.flow.Flow
 
